@@ -12,10 +12,14 @@
     <header class="head">
         <div class="header">
             <span class="logo">NR</span>
-            <a class="name">
+            <a class="name" href="#">
                 Nilesh Rahane
             </a>
-            <nav class="nav">
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"
+                aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="nav" id="main-nav">
                 <a href="#about">About</a>
                 <a href="#skill">Skill</a>
                 <a href="#project">Project</a>
@@ -148,7 +152,7 @@
                     <li style="color:#55749b; font-size:17px; margin-bottom:18px;">• JavaScript (ES6+)</li>
                     <li style="color:#55749b; font-size:17px; margin-bottom:18px;">• C / C++</li>
                     <li style="color:#55749b; font-size:17px; margin-bottom:18px;">• SQL</li>
-                    <li style="color:#55749b; font-size:17px;">• HTML5 &amp; CSS3</li>
+                    <li style="color:#55749b; font-size:17px; margin-bottom:18px;">• HTML5 &amp; CSS3</li>
                 </ul>
 
             </div>
@@ -173,7 +177,7 @@
                     <li style="color:#55749b; font-size:17px; margin-bottom:18px;">• Express.js</li>
                     <li style="color:#55749b; font-size:17px; margin-bottom:18px;">• Tailwind CSS</li>
                     <li style="color:#55749b; font-size:17px; margin-bottom:18px;">• Flask</li>
-                    <li style="color:#55749b; font-size:17px;">• Bootstrap</li>
+                    <li style="color:#55749b; font-size:17px; margin-bottom:18px;">• Bootstrap</li>
                 </ul>
 
             </div>
@@ -199,7 +203,7 @@
                     <li style="color:#55749b; font-size:17px; margin-bottom:18px;">• MongoDB</li>
                     <li style="color:#55749b; font-size:17px; margin-bottom:18px;">• Docker (basics)</li>
                     <li style="color:#55749b; font-size:17px; margin-bottom:18px;">• AWS (basics)</li>
-                    <li style="color:#55749b; font-size:17px;">• Figma</li>
+                    <li style="color:#55749b; font-size:17px; margin-bottom:18px;">• Figma</li>
                 </ul>
 
             </div>
@@ -225,7 +229,7 @@
                     <li style="color:#55749b; font-size:17px; margin-bottom:18px;">• DBMS</li>
                     <li style="color:#55749b; font-size:17px; margin-bottom:18px;">• Operating Systems</li>
                     <li style="color:#55749b; font-size:17px; margin-bottom:18px;">• REST APIs</li>
-                    <li style="color:#55749b; font-size:17px;">• Problem Solving</li>
+                    <li style="color:#55749b; font-size:17px; margin-bottom:18px;">• Problem Solving</li>
                 </ul>
 
             </div>
@@ -391,90 +395,240 @@
         </div>
 
     </section>
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
 
-</body>
+        <!-- Heading -->
+        <p class="section-label">CONTACT</p>
 
-</html>
-</section>
-<!-- Contact Section -->
-<section class="contact-section" id="contact">
+        <h1>Let's work together</h1>
 
-    <!-- Heading -->
-    <p class="section-label">CONTACT</p>
-
-    <h1>Let's work together</h1>
-
-    <p class="section-description">
-        Hiring for an internship or entry-level role? Have a project idea?
-        Send me a message<br>
-        — I typically reply within 48 hours.
-    </p>
+        <p class="section-description">
+            Hiring for an internship or entry-level role? Have a project idea?
+            Send me a message<br>
+            — I typically reply within 48 hours.
+        </p>
 
 
-    <div class="contact-container">
+        <div class="contact-container">
 
-        <!-- Left Side -->
-        <div class="contact-info">
+            <!-- Left Side -->
+            <div class="contact-info">
 
-            <!-- Email -->
-            <div class="info-card">
+                <!-- Email -->
+                <div class="info-card">
 
-                <div class="info-icon">
-                    ✉
+                    <div class="info-icon">
+                        ✉
+                    </div>
+
+                    <div>
+                        <p class="info-title">Email</p>
+                        <p class="info-value">
+                            nileshrahane78@gmail.com
+                        </p>
+                    </div>
+
                 </div>
 
-                <div>
-                    <p class="info-title">Email</p>
-                    <p class="info-value">
-                        nileshrahane78@gmail.com
-                    </p>
+
+                <!-- Location -->
+                <div class="info-card">
+
+                    <div class="info-icon">
+                        📍
+                    </div>
+
+                    <div>
+                        <p class="info-title">Location</p>
+                        <p class="info-value">
+                            Nashik, Maharashtra, India
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- Availability -->
+                <div class="info-card">
+
+                    <div class="info-icon">
+                        ◷
+                    </div>
+
+                    <div>
+                        <p class="info-title">Availability</p>
+                        <p class="info-value">
+                            Open to internships from Summer 2026
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- Social Links -->
+                <div class="social-links">
+
+                    <a href="https://github.com/03niluu" target="_blank">
+                        GitHub
+                    </a>
+
+                    <a href="https://linkedin.com/in/nilesh-rahane-96k" target="_blank">
+                        LinkedIn
+                    </a>
+
                 </div>
 
             </div>
 
 
-            <!-- Location -->
-            <div class="info-card">
+            <!-- Right Side Contact Form -->
+            <div class="contact-form-container">
 
-                <div class="info-icon">
-                    📍
-                </div>
+                <form action="#" method="POST">
 
-                <div>
-                    <p class="info-title">Location</p>
-                    <p class="info-value">
-                        Nashik, Maharashtra, India
-                    </p>
-                </div>
+                    <div class="form-row">
+
+                        <!-- Name -->
+                        <div class="form-group">
+
+                            <label for="name">
+                                Your Name <span>*</span>
+                            </label>
+
+                            <input type="text" id="name" name="name" placeholder="Jane Doe" required>
+
+                        </div>
+
+
+                        <!-- Email -->
+                        <div class="form-group">
+
+                            <label for="email">
+                                Email Address <span>*</span>
+                            </label>
+
+                            <input type="email" id="email" name="email" placeholder="jane@company.com" required>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-row">
+
+                        <!-- Company -->
+                        <div class="form-group">
+
+                            <label for="company">
+                                Company / Organization
+                            </label>
+
+                            <input type="text" id="company" name="company" placeholder="Acme Inc.">
+
+                        </div>
+
+
+                        <!-- Reason -->
+                        <div class="form-group">
+
+                            <label for="reason">
+                                Reason for Contact <span>*</span>
+                            </label>
+
+                            <select id="reason" name="reason" required>
+
+                                <option value="internship">
+                                    Internship Opportunity
+                                </option>
+
+                                <option value="job">
+                                    Job Opportunity
+                                </option>
+
+                                <option value="project">
+                                    Project
+                                </option>
+
+                                <option value="freelance">
+                                    Freelance Work
+                                </option>
+
+                                <option value="other">
+                                    Other
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Message -->
+                    <div class="form-group message-group">
+
+                        <label for="message">
+                            Message <span>*</span>
+                        </label>
+
+                        <textarea id="message" name="message"
+                            placeholder="Tell me about the role, project, or opportunity..." required></textarea>
+
+                    </div>
+
+
+                    <!-- Submit -->
+                    <button type="submit">
+                        Send Message
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- footer -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <!-- Left Side -->
+            <div class="footer-info">
+
+                <h2>Nilesh Rahane</h2>
+
+                <p>
+                    B.Tech Computer Science student building reliable,
+                    user-focused software — open to internships and
+                    entry-level developer roles.
+                </p>
 
             </div>
 
 
-            <!-- Availability -->
-            <div class="info-card">
+            <!-- Navigation -->
+            <nav class="footer-nav">
 
-                <div class="info-icon">
-                    ◷
-                </div>
+                <a href="#about">About</a>
+                <a href="#skill">Skills</a>
+                <a href="#project">Projects</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
 
-                <div>
-                    <p class="info-title">Availability</p>
-                    <p class="info-value">
-                        Open to internships from Summer 2026
-                    </p>
-                </div>
-
-            </div>
+            </nav>
 
 
             <!-- Social Links -->
-            <div class="social-links">
+            <div class="footer-social">
 
-                <a href="https://github.com/03niluu" target="_blank">
+                <a href="https://github.com/03niluu" target="_blank" aria-label="GitHub">
                     GitHub
                 </a>
 
-                <a href="https://linkedin.com/in/nilesh-rahane-96k" target="_blank">
+                <a href="https://linkedin.com/in/nilesh-rahane-96k" target="_blank" aria-label="LinkedIn">
                     LinkedIn
                 </a>
 
@@ -483,172 +637,17 @@
         </div>
 
 
-        <!-- Right Side Contact Form -->
-        <div class="contact-form-container">
-
-            <form action="#" method="POST">
-
-                <div class="form-row">
-
-                    <!-- Name -->
-                    <div class="form-group">
-
-                        <label for="name">
-                            Your Name <span>*</span>
-                        </label>
-
-                        <input type="text" id="name" name="name" placeholder="Jane Doe" required>
-
-                    </div>
-
-
-                    <!-- Email -->
-                    <div class="form-group">
-
-                        <label for="email">
-                            Email Address <span>*</span>
-                        </label>
-
-                        <input type="email" id="email" name="email" placeholder="jane@company.com" required>
-
-                    </div>
-
-                </div>
-
-
-                <div class="form-row">
-
-                    <!-- Company -->
-                    <div class="form-group">
-
-                        <label for="company">
-                            Company / Organization
-                        </label>
-
-                        <input type="text" id="company" name="company" placeholder="Acme Inc.">
-
-                    </div>
-
-
-                    <!-- Reason -->
-                    <div class="form-group">
-
-                        <label for="reason">
-                            Reason for Contact <span>*</span>
-                        </label>
-
-                        <select id="reason" name="reason" required>
-
-                            <option value="internship">
-                                Internship Opportunity
-                            </option>
-
-                            <option value="job">
-                                Job Opportunity
-                            </option>
-
-                            <option value="project">
-                                Project
-                            </option>
-
-                            <option value="freelance">
-                                Freelance Work
-                            </option>
-
-                            <option value="other">
-                                Other
-                            </option>
-
-                        </select>
-
-                    </div>
-
-                </div>
-
-
-                <!-- Message -->
-                <div class="form-group message-group">
-
-                    <label for="message">
-                        Message <span>*</span>
-                    </label>
-
-                    <textarea id="message" name="message"
-                        placeholder="Tell me about the role, project, or opportunity..." required></textarea>
-
-                </div>
-
-
-                <!-- Submit -->
-                <button type="submit">
-                    Send Message
-                </button>
-
-            </form>
-
-        </div>
-
-    </div>
-
-</section>
-<!-- footer -->
-<footer class="footer">
-
-    <div class="footer-container">
-
-        <!-- Left Side -->
-        <div class="footer-info">
-
-            <h2>Nilesh Rahane</h2>
+        <!-- Bottom Line -->
+        <div class="footer-bottom">
 
             <p>
-                B.Tech Computer Science student building reliable,
-                user-focused software — open to internships and
-                entry-level developer roles.
+                © 2026 Nilesh Rahane. All rights reserved.
             </p>
 
         </div>
 
-
-        <!-- Navigation -->
-        <nav class="footer-nav">
-
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#education">Education</a>
-            <a href="#contact">Contact</a>
-
-        </nav>
-
-
-        <!-- Social Links -->
-        <div class="footer-social">
-
-            <a href="https://github.com/03niluu" target="_blank" aria-label="GitHub">
-                GitHub
-            </a>
-
-            <a href="https://linkedin.com/in/nilesh-rahane-96k" target="_blank" aria-label="LinkedIn">
-                LinkedIn
-            </a>
-
-        </div>
-
-    </div>
-
-
-    <!-- Bottom Line -->
-    <div class="footer-bottom">
-
-        <p>
-            © 2026 Nilesh Rahane. All rights reserved.
-        </p>
-
-    </div>
-
-</footer>
-<script src="javascript/script.js"></script>
+    </footer>
+    <script src="javascript/script.js"></script>
 </body>
 
 </html>
